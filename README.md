@@ -8,7 +8,7 @@
 
 An automated **Canadian Aviation Regulations (CARs) Part 702 and Part 705 Flight and Duty Time Tracking Excel Spreadsheet** designed for commercial air operators. This **pilot duty time calculator** and **Fatigue Risk Management (FRMS) scheduling tool** helps flight dispatchers, crew schedulers, and Chief Pilots track **rolling flight time limits (28/90/365-day windows)**, calculate **Flight Duty Period (FDP) maximums**, monitor **mandatory rest periods**, and prevent **Transport Canada compliance violations** before flight dispatch.
 
-> [**Launch the Interactive CARs 702/705 Flight Duty Tracker Web Demo (Single-Use Trial)**](https://hyvoid.github.io/Aviation-Compliance-Research-Repository/)
+> [**Launch the Interactive CARs 702/705 Flight Duty Tracker Web Demo (Single-Use Trial)**](https://hyvoid.github.io/cars-702-705-flight-duty-time-tracker-excel/)
 >
 > > [**Download the Multi-Pilot CARs Flight & Duty Time Compliance Excel Workbook**](https://www.theseusworkshop.com/l/dutytracker?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=cars-flight-duty-tracker)
 
@@ -20,7 +20,7 @@ Eliminate manual spreadsheet errors, automate **CARs Subpart 702 aerial work and
 
 <img width="1672" height="941" alt="Canadian CARs 702 and 705 Flight Duty Time Tracker Excel Template Dashboard for Pilot Scheduling and Transport Canada Compliance" src="https://github.com/user-attachments/assets/cc792931-2477-40d4-9bd7-e92418817c77" />
 
-> **Test Drive the Logic Before You Buy:** [Try the Interactive Canadian Pilot Flight & Duty Time Calculator Web Preview](https://hyvoid.github.io/Aviation-Compliance-Research-Repository/)
+> **Test Drive the Logic Before You Buy:** [Try the Interactive Canadian Pilot Flight & Duty Time Calculator Web Preview](https://hyvoid.github.io/cars-702-705-flight-duty-time-tracker-excel/)
 
 ---
 
@@ -133,7 +133,7 @@ To solve this without enterprise overhead, this workbook applies a **Determinist
 Want to see how fast you can verify a pilot's legal availability? Follow this 4-step workflow to test a single flight dispatch right now, then transition to full fleet tracking:
 
 1. **Launch the Interactive Web Sandbox (Step 1 — Free Single-Pilot Test):**
-   Open the [**Live CARs 702/705 Flight Duty Calculator Web Preview**](https://hyvoid.github.io/Aviation-Compliance-Research-Repository/) in your browser. No installation is required to test a single crew assignment scenario.
+   Open the [**Live CARs 702/705 Flight Duty Calculator Web Preview**](https://hyvoid.github.io/cars-702-705-flight-duty-time-tracker-excel/) in your browser. No installation is required to test a single crew assignment scenario.
 2. **Input Planned Report Time & Sector Count (Step 2 — FDP Matrix Check):**
    Enter your pilot's scheduled **local report time**, **planned flight hours**, and **number of flight sectors**, then select the operating rule (**CARs Part 702 or Part 705**). Watch the calculator instantly determine the **Maximum Legal Flight Duty Period (FDP)**.
 3. **Verify Rolling 28 / 90 / 365-Day Cumulative Limits (Step 3 — Pre-Dispatch Gate):**
