@@ -22,14 +22,6 @@ Eliminate manual spreadsheet errors, automate **CARs Subpart 702 aerial work and
 
 > **Test Drive the Logic Before You Buy:** [Try the Interactive Canadian Pilot Flight & Duty Time Calculator Web Preview](https://hyvoid.github.io/Aviation-Compliance-Research-Repository/)
 
-## Spreadsheet Preview
-
-Want to take a closer look before downloading? You can preview the spreadsheet in Google Sheets to explore its layout, structure, and calculation logic.
-
-**[View Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1Xkdcppcw8_AosfS5Tx55lRzo8C4ELLVJ/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
-
-> **Note on Compatibility:** The Google Sheets preview may display occasional `#NAME?` errors or formula warnings due to differences between Google Sheets and Microsoft Excel formula compatibility. These are preview-only compatibility issues and do not affect the functionality of the original Excel workbook. For the intended formula behavior and full functionality, please download and open the `.xlsx` file in Microsoft Excel.
-
 ---
 
 ## Why Manual Crew Scheduling Fails Transport Canada Compliance Audits
